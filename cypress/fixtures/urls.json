@@ -1,0 +1,8 @@
+{
+  "base_url": "https://www.saucedemo.com/",
+  "inventory_url": "inventory.html",
+  "cart_url": "cart.html",
+  "checkout_step_one_url": "checkout-step-one.html",
+  "checkout_step_two_url": "checkout-step-two.html",
+  "checkout_complete_url": "checkout-complete.html"
+}
