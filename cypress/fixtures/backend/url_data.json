@@ -1,0 +1,6 @@
+{
+    "base_url":"https://restful-booker.herokuapp.com",
+    "login_url":"/auth",
+    "booking_url":"/booking",
+    "health_url":"/ping"
+}

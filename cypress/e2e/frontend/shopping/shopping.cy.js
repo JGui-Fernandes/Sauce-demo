@@ -1,12 +1,12 @@
-import * as helper from "../../support/helper"
+import * as helper from "../../../support/helpers/helper.js"
 
-import * as user_data from "../../fixtures/users_data.json"
-import { onLoginPage } from "../../pages/LoginPage"
-import { onInventoryPage } from "../../pages/inventoryPage"
-import { onCartPage } from "../../pages/cartPage";
-import { onCheckoutStepOnePage } from "../../pages/checkoutStepOnePage";
-import { onCheckoutStepTwoPage } from "../../pages/checkoutStepTwoPage";
-import { onCheckoutCompletePage } from "../../pages/checkoutComplete";
+import * as user_data from "../../../fixtures/frontend/users_data.json"
+import { onLoginPage } from "../../../pages/LoginPage"
+import { onInventoryPage } from "../../../pages/inventoryPage"
+import { onCartPage } from "../../../pages/cartPage";
+import { onCheckoutStepOnePage } from "../../../pages/checkoutStepOnePage";
+import { onCheckoutStepTwoPage } from "../../../pages/checkoutStepTwoPage";
+import { onCheckoutCompletePage } from "../../../pages/checkoutComplete";
 
 describe("Shopping tests", () => {
     var item_index = helper.random_item_index()

@@ -1,5 +1,5 @@
 const { defineConfig } = require("cypress");
-const base_url = require("./cypress/fixtures/urls.json").base_url
+const base_url = require("./cypress/fixtures/frontend/urls.json").base_url
 
 module.exports = defineConfig({
   allowCypressEnv: false,

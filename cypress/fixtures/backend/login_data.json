@@ -1,0 +1,20 @@
+{
+  "admin":{
+    "username":"admin",
+    "password":"password123"
+  },
+  "incorrect_password":{
+    "username":"admin",
+    "password":"wrong_pass"
+  },
+  "empty_credentials":{
+    "username":"",
+    "password":""
+  },
+  "missing_username":{
+    "password":"password123"
+  },
+  "missing_password":{
+    "username":"admin"
+  }
+}

@@ -1,6 +1,6 @@
-import * as user_data from "../../fixtures/users_data.json"
-import { onLoginPage } from "../../pages/LoginPage"
-import { onInventoryPage } from "../../pages/InventoryPage"
+import * as user_data from "../../../fixtures/frontend/users_data.json"
+import { onLoginPage } from "../../../pages/LoginPage"
+import { onInventoryPage } from "../../../pages/InventoryPage"
 
 describe("Login tests", () => {
 

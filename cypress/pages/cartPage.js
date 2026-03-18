@@ -1,4 +1,4 @@
-import * as url_data from "../fixtures/urls.json"
+import * as url_data from "../fixtures/frontend/urls.json"
 
 export class CartPage{
     get cartList(){
